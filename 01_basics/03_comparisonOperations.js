@@ -34,8 +34,7 @@ let str2 = " world";
 str3 = str + str2;
 
 console.log(str3); // string1 and 2 get added
-
-
+ 
 console.log("abc"+3+2); // output => abc32 -> string
 
 console.log(1+4+"5"); // output => 55 -> string
@@ -63,3 +62,5 @@ console.log(null>=0) // true because comparison operators >,<,>=,<= work differe
 console.log(undefined > 0)
 console.log(undefined>=0)
 console.log(undefined == 0)
+
+
